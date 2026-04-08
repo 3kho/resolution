@@ -46,7 +46,7 @@
 		"canvas-confetti": "^1.9.4",
 		"dompurify": "^3.3.2",
 		"dotenv": "^16.4.0",
-		"drizzle-orm": "^0.45.1",
+		"drizzle-orm": "^0.45.2",
 		"jsonwebtoken": "^9.0.3",
 		"lucia": "^3.2.2",
 		"monaco-editor": "^0.55.1",
